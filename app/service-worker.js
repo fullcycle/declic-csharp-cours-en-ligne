@@ -1,5 +1,5 @@
 'use strict';
-const VERSION = 'csharp-cours-726aeaa03680e9f1';
+const VERSION = 'csharp-cours-3d5d41a531867450';
 const CACHE = 'declic-csharp-' + VERSION;
 self.addEventListener('install', event => event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(['./', './index.html', './mobile.css', './mobile.js', './browser-bridge.js'])).then(() => self.skipWaiting())));
 self.addEventListener('activate', event => event.waitUntil(self.clients.claim()));
